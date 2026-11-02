@@ -1,0 +1,32 @@
+{
+  "id": "com.example.probe",
+  "name": "Probe",
+  "version": "1.0.0",
+  "description": "probe",
+  "author": "Developer",
+  "searchable": true,
+  "icon": "🔍",
+  "type": "extension",
+  "launcherSdk": "^4.13.0",
+  "preferences": [
+    {
+      "name": "maxResults",
+      "type": "number",
+      "title": "Max results",
+      "description": "How many search results to return per query.",
+      "default": 10
+    }
+  ],
+  "commands": [
+    {
+      "id": "search",
+      "name": "Search Probe",
+      "description": "probe",
+      "mode": "view",
+      "component": "DetailView"
+    }
+  ],
+  "background": {
+    "main": "dist/worker.js"
+  }
+}

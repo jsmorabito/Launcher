@@ -61,7 +61,9 @@ try {
   ];
 
   if (dryRun) {
-    console.log(`[dry-run] would bump package.json → ${version}, pin launcher-sdk → ^${sdkVersion}`);
+    console.log(
+      `[dry-run] would bump package.json → ${version}, pin launcher-sdk → ^${sdkVersion}`,
+    );
     console.log(
       '[dry-run] would update scaffoldService.ts offline fallback, Cargo.toml, Cargo.lock',
     );
@@ -69,7 +71,8 @@ try {
     // 1. package.json: version + declared SDK dep
     pkg.version = version;
     if (pkg.dependencies?.['launcher-sdk']) pkg.dependencies['launcher-sdk'] = `^${sdkVersion}`;
-    if (pkg.devDependencies?.['launcher-sdk']) pkg.devDependencies['launcher-sdk'] = `^${sdkVersion}`;
+    if (pkg.devDependencies?.['launcher-sdk'])
+      pkg.devDependencies['launcher-sdk'] = `^${sdkVersion}`;
     writeFileSync(pkgPath, JSON.stringify(pkg, null, 2) + '\n');
     console.log('✓ package.json');
 
@@ -144,7 +147,7 @@ try {
     console.log('\n[dry-run] no changes pushed.');
   } else {
     console.log(`\n✓ ${tag} pushed.${prUrl ? ` PR: ${prUrl}` : ' Open a PR manually.'}`);
-    console.log('  release-launcher.yml will build all 6 targets, publish, and notify asyar.org.');
+    console.log('  release-launcher.yml will build all 6 targets, and publish.');
   }
 } catch (e) {
   console.error(`\n✖ ${e.message}`);

@@ -67,8 +67,8 @@
       }
     ],
     "security": {
-      "csp": "default-src 'self'; worker-src 'self' blob:; script-src 'self' blob: launcher-extension: http://launcher-extension.localhost 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: launcher-icon: http://launcher-icon.localhost launcher-extension: http://launcher-extension.localhost launcher-thumb: http://launcher-thumb.localhost asset: https://asset.localhost data: https://*; connect-src 'self' https://api.openai.com https://api.anthropic.com https://generativelanguage.googleapis.com https://openrouter.ai https://asyar.org http://localhost:* https://*; frame-src launcher-extension: http://launcher-extension.localhost blob:; font-src 'self'; object-src 'none'; base-uri 'self'",
-      "devCsp": "default-src 'self'; worker-src 'self' blob:; script-src 'self' blob: launcher-extension: http://launcher-extension.localhost 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: launcher-icon: http://launcher-icon.localhost launcher-extension: http://launcher-extension.localhost launcher-thumb: http://launcher-thumb.localhost asset: https://asset.localhost data: https://*; connect-src 'self' https://api.openai.com https://api.anthropic.com https://generativelanguage.googleapis.com https://openrouter.ai https://asyar.org http://localhost:* https://*; frame-src launcher-extension: http://launcher-extension.localhost blob:; font-src 'self'; object-src 'none'; base-uri 'self'",
+      "csp": "default-src 'self'; worker-src 'self' blob:; script-src 'self' blob: launcher-extension: http://launcher-extension.localhost 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: launcher-icon: http://launcher-icon.localhost launcher-extension: http://launcher-extension.localhost launcher-thumb: http://launcher-thumb.localhost asset: https://asset.localhost data: https://*; connect-src 'self' https://api.openai.com https://api.anthropic.com https://generativelanguage.googleapis.com https://openrouter.ai http://localhost:* https://*; frame-src launcher-extension: http://launcher-extension.localhost blob:; font-src 'self'; object-src 'none'; base-uri 'self'",
+      "devCsp": "default-src 'self'; worker-src 'self' blob:; script-src 'self' blob: launcher-extension: http://launcher-extension.localhost 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: launcher-icon: http://launcher-icon.localhost launcher-extension: http://launcher-extension.localhost launcher-thumb: http://launcher-thumb.localhost asset: https://asset.localhost data: https://*; connect-src 'self' https://api.openai.com https://api.anthropic.com https://generativelanguage.googleapis.com https://openrouter.ai http://localhost:* https://*; frame-src launcher-extension: http://launcher-extension.localhost blob:; font-src 'self'; object-src 'none'; base-uri 'self'",
       "capabilities": ["default", "hud", "snap-guides"]
     },
     "macOSPrivateApi": true
@@ -97,7 +97,7 @@
     "updater": {
       "active": true,
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEMyNDUwMkFDNTdBOUQxMjUKUldRbDBhbFhyQUpGd3ArcUplOWtFTk1UV1I1QWIweGtCRU0zMTd5YjZZTXdJbi95Zm43aExZZk0K",
-      "endpoints": ["https://asyar.org/api/update/{{target}}-{{arch}}/{{current_version}}"]
+      "endpoints": []
     },
     "deep-link": {
       "desktop": {
